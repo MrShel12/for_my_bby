@@ -1,0 +1,19 @@
+<div class="container">
+
+  <div 
+    class="card"
+    *ngFor="let card of cards; let i = index"
+    [ngStyle]="{'transform': 'rotate(' + card.rotate + ')'}"
+    (click)="toggle(i)"
+  >
+
+    <h2>{{ card.title }}</h2>
+
+    <div class="hidden" *ngIf="card.open">
+      <p>{{ card.text }}</p>
+      <img [src]="card.image">
+    </div>
+
+  </div>
+
+</div>

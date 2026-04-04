@@ -1,0 +1,110 @@
+
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  overflow: hidden;
+  font-family: 'Arial Black', sans-serif;
+}
+
+
+.container {
+  position: relative;
+  width: 100%;
+  height: 100vh;
+  overflow: hidden;
+}
+
+
+.container::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+
+  background: url("../assets/fondo.jpg") center/cover no-repeat;
+
+  z-index: -2;
+}
+
+
+.container::after {
+  content: "";
+  position: absolute;
+  width: 200%;
+  height: 200%;
+
+  background-image: radial-gradient(white 2px, transparent 2px);
+  background-size: 50px 50px;
+
+  animation: floatDots 20s linear infinite;
+
+  opacity: 0.2;
+  z-index: -1;
+}
+
+
+@keyframes floatDots {
+  0% {
+    transform: translate(0, 0);
+  }
+  100% {
+    transform: translate(-200px, -200px);
+  }
+}
+
+
+.card {
+  position: absolute;
+  background: rgb(167, 141, 164);
+  color: black;
+  padding: 15px;
+  border: 3px solid #e7ace4;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 4px 4px 0px #303035;
+  border-radius: 8px;
+
+  transform: rotate(-5deg);
+}
+
+/* rotaciones diferentes */
+.card:nth-child(2) { transform: rotate(5deg); }
+.card:nth-child(3) { transform: rotate(-8deg); }
+.card:nth-child(4) { transform: rotate(6deg); }
+
+/* hover */
+.card:hover {
+  transform: scale(1.08) rotate(0deg) !important;
+  box-shadow: 6px 6px 15px rgba(202, 88, 88, 0.4);
+}
+
+/* títulos */
+.card h2 {
+  font-size: 2.5rem;
+  font-family: 'Great Vibes', cursive;
+  margin: 0;
+  color: #131111;
+}
+
+/* contenido oculto */
+.hidden {
+  margin-top: 10px;
+  background: #111;
+  color: white;
+  padding: 10px;
+  border-radius: 5px;
+}
+
+/* imagen dentro de tarjetas */
+img {
+  width: 100%;
+  margin-top: 10px;
+  border-radius: 5px;
+}
+
+/* posiciones tipo collage */
+.card:nth-child(1) { top: 10%; left: 10%; }
+.card:nth-child(2) { top: 30%; right: 15%; }
+.card:nth-child(3) { bottom: 25%; left: 20%; }
+.card:nth-child(4) { bottom: 10%; right: 10%; }
