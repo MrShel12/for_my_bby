@@ -14,7 +14,7 @@ export class App {
     {
       title: "(disculpa el fondo) presiona aquí jsj",
       text: "Aquí va tu mensaje bonito ❤️",
-      image: "assets/foto1.jpg",
+      image: "https://i.pinimg.com/736x/62/a3/62/62a362194b176579050761c2da74a2e5.jpg",
       open: false,
       rotate: "-10deg"
     },
