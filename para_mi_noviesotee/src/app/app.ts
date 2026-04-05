@@ -5,7 +5,7 @@ import { CommonModule } from '@angular/common';
   selector: 'app-root',
   standalone: true,
   imports: [CommonModule],
-  
+  templateUrl: './app.html',
   styleUrls: ['./app.css']
 })
 export class App {
